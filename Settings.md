@@ -11,3 +11,10 @@ MasterSetPort | 5550 | Specify TCP port for set operations of master memory
 MasterGetPort | 5551 | Specify TCP port for get operations of master memory
 SlaveSetPort | 5552 | Specify TCP port for set operations of slave memory
 SlaveGetPort | 5553 | Specify TCP port for get operations of slave memory
+ServiceThreadNumber | 4 | Specify the number of threads reserved to entrypoint memcached like interfaces
+ClientEntrypointPort | 5555 |  Specify the TCP port for memcached like interface
+ScalePeriod | 60 | Number of seconds of usage metricator period. Interval of time between checks
+GetScaleUpLevel | 0.5 | Value between 0,1 to trigger scale up from get threads usage percent. When Get threads usage level reaches that value, system will requests a scale up. 0 means ignore value 
+GetScaleDownLevel | 0.001 | Value between 0,1 to trigger scale down from get threads usage percent. When Get threads usage level reaches that value, system will requests a scale down. 0 means ignore value 
+SetScaleUpLevel | 0.5 | Value between 0,1 to trigger scale up from Set thread usage percent. When Set thread usage level reaches that value, system will requests a scale up. 0 means ignore value 
+SetScaleDownLevel | 0.001 | Value between 0,1 to trigger scale down from set thread usage percent. When set thread usage level reaches that value, system will requests a scale down. 0 means ignore value 
