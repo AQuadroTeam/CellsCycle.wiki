@@ -18,3 +18,8 @@ GetScaleUpLevel | 0.5 | Value between 0,1 to trigger scale up from get threads u
 GetScaleDownLevel | 0.001 | Value between 0,1 to trigger scale down from get threads usage percent. When Get threads usage level reaches that value, system will requests a scale down. 0 means ignore value 
 SetScaleUpLevel | 0.5 | Value between 0,1 to trigger scale up from Set thread usage percent. When Set thread usage level reaches that value, system will requests a scale up. 0 means ignore value 
 SetScaleDownLevel | 0.001 | Value between 0,1 to trigger scale down from set thread usage percent. When set thread usage level reaches that value, system will requests a scale down. 0 means ignore value 
+AwsImageId | ami-9707fcf8 | This string identifies the AWS ami id to invoke launching a new instance of the application.
+AwsSecurityGroup | SSHToAll | This value identifies the security group applied to new AWS EC2 instances. Security group must permit telnet and ssh incoming communication. 
+AwsKeyName | CellCycleBot | Name of key used for ssh communication for new AWS EC2 instances.
+GitBranch | master | New Instances, booting, pull from git the current source of the application. Updating AMI image is expensive, in this way we can mantain an old version of AMI image and update automatically the code. This value identifies the branch where you are working on. 
+StartFileRelativePath | startOnBoot.py | This is the relative path (from CellsCycle root folder) to file that is invoked on boot on new EC2 instances. 
