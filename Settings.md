@@ -11,6 +11,8 @@ MasterSetPort | 5550 | Specify TCP port for set operations of master memory
 MasterGetPort | 5551 | Specify TCP port for get operations of master memory
 SlaveSetPort | 5552 | Specify TCP port for set operations of slave memory
 SlaveGetPort | 5553 | Specify TCP port for get operations of slave memory
+InternalChannelPort | 5557 | Specify TCP port for internal channel operations
+ExternalChannelPort | 5558 | Specify TCP port for external channel operations
 ServiceThreadNumber | 4 | Specify the number of threads reserved to entrypoint memcached like interfaces
 ClientEntrypointPort | 5555 |  Specify the TCP port for memcached like interface
 ScalePeriod | 60 | Number of seconds of usage metricator period. Interval of time between checks
