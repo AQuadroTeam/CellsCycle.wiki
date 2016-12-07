@@ -13,6 +13,7 @@ SlaveSetPort | 5552 | Specify TCP port for set operations of slave memory
 SlaveGetPort | 5553 | Specify TCP port for get operations of slave memory
 InternalChannelPort | 5557 | Specify TCP port for internal channel operations
 ExternalChannelPort | 5558 | Specify TCP port for external channel operations
+MemoryObjectPort | 5559 | Specify TCP port for memory transfer operations
 ServiceThreadNumber | 4 | Specify the number of threads reserved to entrypoint memcached like interfaces
 ClientEntrypointPort | 5555 |  Specify the TCP port for memcached like interface
 ScalePeriod | 60 | Number of seconds of usage metricator period. Interval of time between checks
@@ -24,4 +25,7 @@ AwsImageId | ami-9707fcf8 | This string identifies the AWS ami id to invoke laun
 AwsSecurityGroup | SSHToAll | This value identifies the security group applied to new AWS EC2 instances. Security group must permit telnet and ssh incoming communication. 
 AwsKeyName | CellCycleBot | Name of key used for ssh communication for new AWS EC2 instances.
 GitBranch | master | New Instances, booting, pull from git the current source of the application. Updating AMI image is expensive, in this way we can mantain an old version of AMI image and update automatically the code. This value identifies the branch where you are working on. 
-StartFileRelativePath | startOnBoot.py | This is the relative path (from CellsCycle root folder) to file that is invoked on boot on new EC2 instances. 
+StartFileRelativePath | startOnBoot.py | This is the relative path (from CellsCycle root folder) to file that is invoked on boot on new EC2 instances.
+AwsProfileName | default | aws profile name in ~/.aws folder
+MaxInstance | 12 | max aws instances
+MinInstance | 5 | min aws instances
